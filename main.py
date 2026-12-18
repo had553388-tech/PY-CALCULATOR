@@ -1,4 +1,5 @@
 """PY CALCULATOR - Android app."""
+__version__ = "0.1.0"
 import os
 from kivy.app import App
 from kivy.core.window import Window
