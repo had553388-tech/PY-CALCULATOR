@@ -68,6 +68,11 @@ class MainActivity : Activity() {
 
         result = label("0", 29f, Color.rgb(93, 165, 255), true).apply {
             gravity = Gravity.CENTER_VERTICAL or Gravity.END
+            setOnClickListener {
+                val clipboard = getSystemService(Context.CLIPBOARD_SERVICE) as android.content.ClipboardManager
+                clipboard.setPrimaryClip(android.content.ClipData.newPlainText("PY CALCULATOR result", text))
+                android.widget.Toast.makeText(this@MainActivity, "تم نسخ النتيجة", android.widget.Toast.LENGTH_SHORT).show()
+            }
         }
         root.addView(result, LinearLayout.LayoutParams(-1, dp(52)))
 
