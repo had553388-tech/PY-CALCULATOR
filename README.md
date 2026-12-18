@@ -1,17 +1,30 @@
 # PY CALCULATOR
 
-Scientific calculator for Android by HAIDER TEAM.
+A native Android scientific calculator by HAIDER TEAM.
 
-## Target platform
-- Android phones only
-- Offline-first operation
-- APK distribution
+## Platform
+- Android phones (minimum Android 6.0 / API 23)
+- Kotlin + Android SDK
+- Offline operation; no network permission is requested
+- Gradle build pipeline produces a debug APK
 
-## Planned features
+## Features implemented
+- Dark navy and blue interface
 - Basic arithmetic and scientific functions
-- Dark navy-blue interface
-- Persistent calculation history
-- Copy and reuse previous results
+- Trigonometric functions use degrees
+- Constants: pi and e
+- Factorial, square root, logarithms and inverse trigonometry
+- Local calculation history saved on the device
+- Tap a history item to reuse its expression
+- Previous answer (Ans)
 
-## Project status
-Repository initialized. Android implementation is the next development stage.
+## Build
+The GitHub Actions workflow `.github/workflows/build-android.yml` builds the APK with Gradle.
+The debug APK is uploaded as the workflow artifact `PY-CALCULATOR-Android-APK`.
+
+## Project layout
+- `app/`: native Android application
+- `app/src/main/java/com/haiderteam/pycalculator/`: Kotlin app and calculator engine
+- `settings.gradle.kts`, `build.gradle.kts`: Gradle configuration
+
+Legacy Python/Kivy files are retained in the repository for reference and are not used by the new native Android build.
