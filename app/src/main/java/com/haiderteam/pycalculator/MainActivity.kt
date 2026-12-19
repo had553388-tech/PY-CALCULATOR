@@ -55,7 +55,7 @@ class MainActivity : Activity() {
             setTextColor(white)
             setHintTextColor(muted)
             hint = "اكتب العملية الحسابية"
-            singleLine = true
+            isSingleLine = true
             textDirection = View.TEXT_DIRECTION_LTR
             gravity = Gravity.CENTER_VERTICAL or Gravity.END
             setPadding(dp(12), 0, dp(12), 0)
